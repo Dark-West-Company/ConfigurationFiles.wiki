@@ -1,1 +1,1 @@
-Welcome to the ConfigurationFiles wiki!
+This will evolve into a wiki location pertaining to everything related to configuring our RedM server. Content will be populated as we learn how to configure everything. If you know something and have the motivation to write it down, inform Vluur.
